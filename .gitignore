@@ -1,0 +1,14 @@
+# 浏览器自动化 profile（含登录态，绝不上传）
+.cdp-profile/
+.edge-profile/
+
+# 本地会话/任务状态
+.claude/
+
+# 原始数据包与下载物（结果小文件已汇总进 results/）
+downloads/
+
+# 临时文件
+tmp*
+*.pyc
+__pycache__/

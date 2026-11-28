@@ -1,0 +1,7 @@
+candidate,plddt,iptm,ptm,h3_plddt,h3_len,interface_contacts_5A,bsa_A2,clashes_2.2A,prodigy_dG,prodigy_Kd,rosetta_dG,cif
+pilot,95.7093,0.9162,0.9454,96.02,17,288,1083.3,5,-9.1,2.0e-07,,/mnt/workspace/AbAg_1OP9/predictions/pilot/1OP9_VHH_Lysozyme/seed_101/predictions/1OP9_VHH_Lysozyme_sample_0.cif
+seed_102,95.7016,0.916,0.9457,95.95,17,349,1134.8,5,-9.2,1.9e-07,,/mnt/workspace/AbAg_1OP9/predictions/seed_102/1OP9_VHH_Lysozyme/seed_102/predictions/1OP9_VHH_Lysozyme_sample_0.cif
+seed_101,95.708,0.916,0.9454,96.01,17,287,1082.8,5,-9.1,2.0e-07,,/mnt/workspace/AbAg_1OP9/predictions/seed_101/1OP9_VHH_Lysozyme/seed_101/predictions/1OP9_VHH_Lysozyme_sample_0.cif
+seed_104,95.2877,0.9121,0.9425,95.67,17,316,1108.9,5,-9.4,1.3e-07,,/mnt/workspace/AbAg_1OP9/predictions/seed_104/1OP9_VHH_Lysozyme/seed_104/predictions/1OP9_VHH_Lysozyme_sample_0.cif
+seed_103,95.3999,0.9119,0.944,95.76,17,321,1101.6,4,-10.0,4.8e-08,,/mnt/workspace/AbAg_1OP9/predictions/seed_103/1OP9_VHH_Lysozyme/seed_103/predictions/1OP9_VHH_Lysozyme_sample_0.cif
+seed_105,95.347,0.9094,0.9428,95.64,17,339,1115.4,5,-9.7,8.3e-08,,/mnt/workspace/AbAg_1OP9/predictions/seed_105/1OP9_VHH_Lysozyme/seed_105/predictions/1OP9_VHH_Lysozyme_sample_0.cif
